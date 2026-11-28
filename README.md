@@ -8,8 +8,13 @@ Prelegal is in the initial planning stage. This repository currently contains pr
 
 Prerequisites, installation, configuration, usage, and testing instructions will be documented as the implementation becomes available. See [issue #1](https://github.com/saquibkhan3101/prelegal/issues/1) for the setup documentation work.
 
+## Project timeline
+
+The project will be completed in 1 week.
+
 ## Repository contents
 
+- [.gitignore](.gitignore): ignore rules for Python/FastAPI and Next.js development.
 - [README.md](README.md): project overview, status, and contribution guidance.
 - [LICENSE](LICENSE): the project's MIT license.
 
